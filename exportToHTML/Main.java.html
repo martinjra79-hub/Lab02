@@ -1,0 +1,44 @@
+<html>
+<head>
+<title>Main.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #7a7e85;}
+.s4 { color: #6aab73;}
+.s5 { color: #2aacb8;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Main.java</font>
+</center></td></tr></table>
+<pre><span class="s0">public class </span><span class="s1">Main </span><span class="s2">{</span>
+    <span class="s0">public static void </span><span class="s1">main</span><span class="s2">(</span><span class="s1">String</span><span class="s2">[] </span><span class="s1">args</span><span class="s2">) {</span>
+<span class="s3">//        Book pasapatee = new Book(&quot;pasapatee&quot;,&quot;Somchai Seatang&quot;,199);</span>
+<span class="s3">//        System.out.println(pasapatee.getDetails();</span>
+<span class="s3">//        pasapatee.updatePrice(-1990000);</span>
+<span class="s3">//        System.out.println(pasapatee.getDetails());</span>
+        <span class="s1">Book blank </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Book</span><span class="s2">();</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s1">blank</span><span class="s2">.</span><span class="s1">getDetails</span><span class="s2">());</span>
+
+
+        <span class="s1">Book unknownBook </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Book</span><span class="s2">();</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s1">unknownBook</span><span class="s2">.</span><span class="s1">getDetails</span><span class="s2">());</span>
+
+        <span class="s1">Book hp1Book </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Book</span><span class="s2">(</span><span class="s4">&quot;Harry Potter and the Philosopher</span><span class="s0">\'</span><span class="s4">s Stone&quot;</span><span class="s2">, </span><span class="s4">&quot;J.K. Rowling&quot;</span><span class="s2">, </span><span class="s5">350.00</span><span class="s2">);</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s1">hp1Book</span><span class="s2">.</span><span class="s1">getDetails</span><span class="s2">());</span>
+
+        <span class="s1">hp1Book</span><span class="s2">.</span><span class="s1">updatePrice</span><span class="s2">(</span><span class="s5">32000.00</span><span class="s2">);</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s1">hp1Book</span><span class="s2">.</span><span class="s1">getDetails</span><span class="s2">());</span>
+    <span class="s2">}</span>
+
+<span class="s2">}</span>
+
+</pre>
+</body>
+</html>
